@@ -1,0 +1,142 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 0 30px;
+    justify-content: space-between;
+    background-color: blueviolet;
+    height: 80px;
+    width: 100%;
+}
+
+.logo {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+
+}
+
+.nav-link a {
+    color: azure;
+    font-size: 24px;
+
+
+    text-decoration: none;
+
+
+}
+
+.nav-link ul {
+    display: flex;
+    /* flex-direction:column; */
+    list-style: none;
+    gap: 20px;
+}
+
+
+.image{
+    background-image: url(image/wallpaper.jpg);
+    height: 300px;
+    width: 100%;
+    background-position:center;
+    /* background-repeat: no-repeat; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    
+    
+
+}
+.image h1{
+    color: azure;
+
+}
+.main{
+    display: flex;
+    text-align: center;
+}
+.games{
+  height: 100%;
+
+    width:50%;
+}
+.forms{
+    top:20px;
+    position: sticky;
+    padding:15px;
+}
+.forms button{
+    border-radius: 30px;
+    background-color: blueviolet;
+    color:white;
+      padding:5px 200px 5px 200px;
+}
+.forms input,.forms textarea{
+    padding:10px 300px 10px 0px;
+}
+.footer{
+    gap:0px;
+    height:400px;
+    background-color: bisque;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    
+}
+.feedback button{
+   border-radius: 30px;
+   padding:5px 30px 5px 30px;
+   background-color: blueviolet;
+   
+
+}
+.last{
+    background-color: blueviolet;
+display: flex;
+justify-content: center;
+align-items: center;
+    height:60px;
+    width:100%;
+    color:white;
+}
+.right{
+    width: 50%;
+    min-height: 1500px;
+}
+.nav-link ul li {
+    position: relative;
+    padding: 10px;
+}
+
+
+.dropdown {
+    
+    position: absolute;
+    top: 44px;
+    left: 0;
+    width: 140px;
+    background-color: blueviolet;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+
+.dropdown-class {
+    display: none;
+}
+
+
+.nav-link ul li:hover > .dropdown-class {
+    display: flex; 
+}
